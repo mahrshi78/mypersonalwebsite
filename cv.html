@@ -1,7 +1,32 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mahrshi Upadhyay | Cybersecurity Portfolio</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mahrshi Upadhyay CV</title>
 <meta name="description" content="Mahrshi Upadhyay, cybersecurity master's student in Gandhinagar, Gujarat. Explore my GRC internship, IT audit experience and network forensics projects.">
-<link rel="stylesheet" href="portfolio.css"><link rel="icon" type="image/svg+xml" sizes="any" href="mu-logo.svg"><style>.logo{gap:9px}.logo .brand-name{font:700 18px/1.04 Arial,sans-serif;letter-spacing:-.65px;color:#10264a}.brand-name b{display:block;color:#125cce}@media(max-width:390px){.logo .brand-name{font-size:15px}.logo{gap:4px}.bar #toggle{margin-left:4px}}@media(min-width:901px){nav{gap:clamp(14px,2vw,32px)}}@media(min-width:901px) and (max-width:1050px){.bar{width:96%}nav{gap:12px;font-size:.88rem}} </style></head><body><div class="wrap cv"><div class="buttons" style="padding-top:24px"><a class="logo" href="index.html" aria-label="Mahrshi Upadhyay home"><img src="mu-shield.svg" alt="MU" width="48" height="48" style="width:clamp(40px,5vw,48px);height:auto;display:block"><span class="brand-name">Mahrshi <b>Upadhyay</b></span></a><a class="btn" href="social.html">Connect</a><a class="btn" href="contact.html">Contact</a><button class="btn primary" onclick="window.print()">Print / Save PDF</button></div><section id="home" class="hero" style="display:block;min-height:0"><div class="intro"><div class="status" style="margin-top:24px"><i></i>Open to work &amp; internships</div>
+<link rel="stylesheet" href="portfolio.css"><link rel="icon" type="image/svg+xml" sizes="any" href="mu-logo.svg"><style>.logo{gap:9px}.logo .brand-name{font:700 18px/1.04 Arial,sans-serif;letter-spacing:-.65px;color:#10264a}.brand-name b{display:block;color:#125cce}@media(max-width:390px){.logo .brand-name{font-size:15px}.logo{gap:4px}.bar #toggle{margin-left:4px}}@media(min-width:901px){nav{gap:clamp(14px,2vw,32px)}}@media(min-width:901px) and (max-width:1050px){.bar{width:96%}nav{gap:12px;font-size:.88rem}} 
+.cv-tools{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:20px}
+.cv-tools .btn{min-height:46px;flex:1 0 auto}
+.cv-tools a:not(.primary),.cv-tools button{background:white;border-color:#c7d8ed;color:#134d91}
+#help{margin:12px 0;font-size:.93rem;color:#415677}#help a{color:#135bac;text-decoration:underline}
+.cv>.buttons:first-child{justify-content:space-between;gap:8px}
+@media(max-width:550px){.cv>.buttons:first-child .btn{padding:10px 8px;font-size:.84rem}.cv-tools{gap:8px}.cv-tools .btn{padding:12px 9px}.cv-tools .primary{flex-basis:100%}.cv .intro .buttons{overflow-wrap:anywhere;display:block}}
+@media print{@page{size:A4;margin:12mm}.cv-tools,#help{display:none!important}.cv{font-size:10pt;line-height:1.2}.cv p,.cv .intro p{font-size:10pt;line-height:1.22;margin:0}.cv article,.cv .row,.cv details{break-inside:avoid;padding:2pt 0;border:0!important;margin:0}.cv .row{display:block}.cv section:not(.hero){padding:4pt 0;margin:3pt 0}.cv h2{font-size:13pt;margin:0 0 2pt}.cv h3,.cv summary{font-size:10pt;margin:0;padding:2pt 0}.cv .role{font-size:12pt;margin-bottom:3pt}.cv h1{font-size:22pt}.cv details p{padding:0}.cv details small{font-size:9pt}.cv .row strong{font-size:10pt}.cv .intro:after{font-size:9pt}}
+</style></head><body><div class="wrap cv"><div class="buttons" style="padding-top:24px"><a class="logo" href="index.html" aria-label="Mahrshi Upadhyay home"><img src="mu-shield.svg" alt="MU" width="48" height="48" style="width:clamp(40px,5vw,48px);height:auto;display:block"><span class="brand-name">Mahrshi <b>Upadhyay</b></span></a><a class="btn" href="social.html">Connect</a><a class="btn" href="contact.html">Contact</a></div>
+<div class="cv-tools">
+<a class="btn primary" href="Mahrshi-Upadhyay-CV.pdf" download="Mahrshi-Upadhyay-CV.pdf">Download PDF</a>
+<a class="btn" href="Mahrshi-Upadhyay-CV.pdf">Open PDF</a>
+<button class="btn" id="printCV" type="button">Print CV</button>
+</div>
+<p id="help">If printing is unavailable, open the PDF in your browser and use its Print or Save option.</p>
+<script>
+const printCV=document.getElementById('printCV');
+let folded=[];
+function expandSections(){folded=[...document.querySelectorAll('details:not([open])')];folded.forEach(item=>item.open=true)}
+window.addEventListener('beforeprint',expandSections);
+window.addEventListener('afterprint',()=>folded.forEach(item=>item.open=false));
+printCV.addEventListener('click',()=>{
+ document.getElementById('help').innerHTML='No print dialog? <a href="Mahrshi-Upadhyay-CV.pdf">Open the A4 PDF</a> and print it from your browser or PDF reader.';
+ try{window.print()}catch{location.assign('Mahrshi-Upadhyay-CV.pdf')}
+});
+</script><section id="home" class="hero" style="display:block;min-height:0"><div class="intro"><div class="status" style="margin-top:24px"><i></i>Open to work &amp; internships</div>
 <h1>Mahrshi <span>Upadhyay</span></h1><p class="buttons">Gandhinagar · mahrshiupadhyay99@gmail.com</p><div class="role">Cybersecurity Master’s Student</div>
 <p>I study cybersecurity at Ganpat University, with a focus on governance, risk &amp; compliance (GRC), IT audit and digital forensics.</p>
 </div></section><section id="skills"><div class="label">Skills</div><h2>Areas of focus</h2><div class="grid">
