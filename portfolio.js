@@ -4,12 +4,6 @@ btn.onclick=()=>menu(!nav.classList.contains('open'));
 document.onclick=e=>{if(!btn.contains(e.target))menu(false)};
 document.onkeydown=e=>{if(e.key==='Escape')menu(false)};
 
-const form=document.querySelector('.mail');
-if(form)form.onsubmit=e=>{
- e.preventDefault();
- const f=new FormData(form);
- location.href='mailto:mahrshiupadhyay99@gmail.com?subject='+encodeURIComponent('Portfolio enquiry from '+f.get('name'))+'&body='+encodeURIComponent(f.get('message')+'\n\n'+f.get('name')+'\n'+f.get('email'));
-};
 if(document.querySelector('canvas')){
 const oldPage=location.hash.slice(1);
 if(['skills','projects','experience','education','contact'].includes(oldPage))location.replace(oldPage+'.html');
