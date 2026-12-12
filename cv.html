@@ -9,13 +9,27 @@
 .cv>.buttons:first-child{justify-content:space-between;gap:8px}
 @media(max-width:550px){.cv>.buttons:first-child .btn{padding:10px 8px;font-size:.84rem}.cv-tools{gap:8px}.cv-tools .btn{padding:12px 9px}.cv-tools .primary{flex-basis:100%}.cv .intro .buttons{overflow-wrap:anywhere;display:block}}
 @media print{@page{size:A4;margin:12mm}.cv-tools,#help{display:none!important}.cv{font-size:10pt;line-height:1.2}.cv p,.cv .intro p{font-size:10pt;line-height:1.22;margin:0}.cv article,.cv .row,.cv details{break-inside:avoid;padding:2pt 0;border:0!important;margin:0}.cv .row{display:block}.cv section:not(.hero){padding:4pt 0;margin:3pt 0}.cv h2{font-size:13pt;margin:0 0 2pt}.cv h3,.cv summary{font-size:10pt;margin:0;padding:2pt 0}.cv .role{font-size:12pt;margin-bottom:3pt}.cv h1{font-size:22pt}.cv details p{padding:0}.cv details small{font-size:9pt}.cv .row strong{font-size:10pt}.cv .intro:after{font-size:9pt}}
-</style></head><body><div class="wrap cv"><div class="buttons" style="padding-top:24px"><a class="logo" href="index.html" aria-label="Mahrshi Upadhyay home"><img src="mu-shield.svg" alt="MU" width="48" height="48" style="width:clamp(40px,5vw,48px);height:auto;display:block"><span class="brand-name">Mahrshi <b>Upadhyay</b></span></a><a class="btn" href="social.html">Connect</a><a class="btn" href="contact.html">Contact</a></div>
+#copyLink{color:#125cce;padding:4px 0;font-weight:600;text-decoration:underline}#linkBox{width:100%;padding:10px;margin:6px 0;border:1px solid #9ab6da;font-size:16px;border-radius:8px}#inApp{font-size:.92rem;line-height:1.45;color:#405677;margin-top:10px}#help{margin:6px 0}.cv #home{padding-top:0}@media print{#inApp{display:none!important}}</style></head><body><div class="wrap cv"><div class="buttons" style="padding-top:24px"><a class="logo" href="index.html" aria-label="Mahrshi Upadhyay home"><img src="mu-shield.svg" alt="MU" width="48" height="48" style="width:clamp(40px,5vw,48px);height:auto;display:block"><span class="brand-name">Mahrshi <b>Upadhyay</b></span></a><a class="btn" href="social.html">Connect</a><a class="btn" href="contact.html">Contact</a></div>
 <div class="cv-tools">
 <a class="btn primary" href="Mahrshi-Upadhyay-CV.pdf" download="Mahrshi-Upadhyay-CV.pdf">Download PDF</a>
 <a class="btn" href="Mahrshi-Upadhyay-CV.pdf">Open PDF</a>
 <button class="btn" id="printCV" type="button">Print CV</button>
 </div>
-<p id="help">If printing is unavailable, open the PDF in your browser and use its Print or Save option.</p>
+<div id="inApp"><button type="button" id="copyLink">Copy PDF link</button> <span id="copyStatus" role="status"></span><input hidden readonly id="linkBox" aria-label="PDF link"><div id="hint" hidden>In Instagram, tap ⋮ and choose Open in external browser, or paste the PDF link into Chrome to save or print.</div></div><p id="help"></p>
+<script>
+const pdfLink=document.querySelector('.cv-tools a[download]').href;
+const hint=document.getElementById('hint');
+if(/Instagram|FBAN|FBAV|; wv\)/i.test(navigator.userAgent)){
+ hint.hidden=false;
+ document.getElementById('printCV').hidden=true;
+ document.getElementById('printCV').style.display='none';
+}
+document.getElementById('copyLink').onclick=async()=>{
+ const status=document.getElementById('copyStatus'),field=document.getElementById('linkBox');
+ try{await navigator.clipboard.writeText(pdfLink);status.textContent='Copied. Paste into your browser to save or print.'}
+ catch{field.hidden=false;field.value=pdfLink;field.focus();field.select();status.textContent='Select and copy the link below.'}
+};
+</script>
 <script>
 const printCV=document.getElementById('printCV');
 let folded=[];
