@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="80 96 1094 1094" role="img" aria-label="Mahrshi Upadhyay"><title>MU — Mahrshi Upadhyay</title>
+<defs><linearGradient id="blue" x1="0" y1="0" x2="1" y2=".65"><stop stop-color="#00b1fa"/><stop offset=".7" stop-color="#135afa"/><stop offset="1" stop-color="#1331bd"/></linearGradient><linearGradient id="ink" x2="0" y2="1"><stop stop-color="#102963"/><stop offset="1" stop-color="#124ecf"/></linearGradient></defs>
+<path fill="url(#blue)" d="M171 106 627 375 920 198V380L667 543V934L516 837V529L320 398V972Q171 843 171 750Z"/>
+<path fill="url(#ink)" d="M954 179 1083 106V739C1083 884 872 1036 627 1186L516 1110V858L675 970Q695 985 722 973C813 932 895 863 895 785V451L954 418Z"/>
+<path d="M171 106 320 398 516 529 667 543Z" fill="#fff" opacity=".16"/>
+<path d="M627 375 920 198V380L667 543Z" fill="#1557e2" opacity=".62"/>
+<path d="M516 529 667 543V934Z" fill="#002396" opacity=".36"/>
+<path d="M1083 106 954 418 895 451V785Z" fill="#1375fb" opacity=".6"/>
+<path d="M516 858 675 970 627 1186 516 1110Z" fill="#081f6e" opacity=".76"/>
+<g fill="none" stroke="#078cf0" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"><path d="M415 584V904L465 937V1011M782 817V580L835 545"/><circle cx="415" cy="548" r="36"/><circle cx="782" cy="850" r="36"/></g>
+<path fill="#039eea" d="m627 141 91 54-91 55-91-55z"/><path fill="#1558ef" d="m536 195 91 55 91-55v51l-91 55-91-55z"/>
+</svg>
