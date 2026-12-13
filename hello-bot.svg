@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 96">
+<title>Hello! A little blue robot waves and dances</title>
+<defs>
+<linearGradient id="shell" x2=".3" y2="1"><stop stop-color="#72ebff"/><stop offset=".48" stop-color="#278cff"/><stop offset="1" stop-color="#144aca"/></linearGradient>
+<linearGradient id="visor" x2="0" y2="1"><stop stop-color="#193b76"/><stop offset="1" stop-color="#081835"/></linearGradient>
+</defs>
+<style>
+@media(prefers-reduced-motion:no-preference){
+#body{transform-origin:36px 78px;animation:groove 1.6s ease-in-out infinite}
+#head{transform-origin:36px 57px;animation:nod 1.6s ease-in-out infinite}
+#hand{transform-origin:65px 65px;animation:wave .54s ease-in-out infinite alternate}
+#arm{transform-origin:26px 65px;animation:swing .8s ease-in-out infinite alternate}
+#left,#right{transform-origin:32px 77px;animation:kick 1.6s ease-in-out infinite}
+#right{animation-name:step;transform-origin:41px 77px}
+#eyes{transform-origin:36px 44px;animation:blink 3.2s infinite}
+#hello{transform-origin:40px 24px;animation:pop 3.2s ease-in-out infinite}
+}
+@keyframes groove{0%,100%{transform:rotate(-6deg)}25%,75%{transform:translateY(2px)}50%{transform:rotate(6deg)}}
+@keyframes nod{0%,100%{transform:rotate(9deg)}50%{transform:rotate(-9deg)}}
+@keyframes wave{from{transform:rotate(-13deg)}to{transform:rotate(24deg)}}
+@keyframes swing{from{transform:rotate(-10deg)}to{transform:rotate(62deg)}}
+@keyframes kick{0%,45%,100%{transform:rotate(0)}70%{transform:rotate(32deg)}}
+@keyframes step{0%,50%,100%{transform:rotate(0)}20%{transform:rotate(-34deg)}}
+@keyframes blink{0%,42%,48%,100%{transform:scaleY(1)}45%{transform:scaleY(.08)}}
+@keyframes pop{0%,100%{transform:scale(1)}45%{transform:scale(.94)}55%{transform:scale(1.04)}}
+</style>
+<ellipse cx="36" cy="91" rx="23" ry="3" fill="#c6ddee"/>
+<g stroke="#112e63" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="url(#shell)">
+<g id="left"><path d="M31 76L28 86" stroke-width="6"/><rect x="19" y="83" width="15" height="8" rx="4"/></g>
+<g id="right"><path d="M41 76L44 86" stroke-width="6"/><rect x="39" y="83" width="15" height="8" rx="4"/></g>
+<g id="body">
+<g id="arm"><path d="M26 65L16 71 10 65" fill="none" stroke-width="5"/><circle cx="10" cy="64" r="5.5"/></g>
+<path d="M47 64Q55 72 65 65" fill="none" stroke-width="5"/>
+<g id="hand"><path d="M65 65V55" stroke-width="5"/><path d="M60 54L56 49Q56 45 61 48V42Q62 39 65 43L66 40Q69 38 70 43Q75 40 74 46L73 52Q72 57 65 57Z" fill="#d8f5ff"/><rect x="59" y="55" width="12" height="6" rx="3"/></g>
+<rect x="23" y="56" width="27" height="24" rx="9"/>
+<path d="M31 65L36 67 42 65V70Q42 74 36 76Q31 74 31 70Z" stroke="none" fill="white"/>
+<g id="head"><rect x="10" y="39" width="52" height="14" rx="6"/>
+<rect x="13" y="27" width="46" height="34" rx="14"/>
+<rect x="17" y="32" width="38" height="24" rx="10" fill="url(#visor)" stroke="#a0eaff" stroke-width="1.4"/>
+<g id="eyes" stroke="#69f8ff" stroke-width="4.5"><path d="M27 41v4M45 41v4"/></g>
+<path d="M32 48q4 6 8 0" fill="none" stroke="white" stroke-width="2.2"/>
+</g></g></g>
+<g id="hello"><rect x="9" y="2" width="62" height="20" rx="10" fill="#145bc9"/><path d="M30 20l2 6 9-6" fill="#145bc9"/><text x="40" y="17.5" fill="white" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="16">Hello!</text></g></svg>

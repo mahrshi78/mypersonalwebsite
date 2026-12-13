@@ -41,3 +41,10 @@ section:not(.hero){padding:42px 0;margin:0}h2{margin-bottom:26px;font-size:clamp
 @media(max-width:760px){.grid,.pair{grid-template-columns:1fr}.hero h1{font-size:clamp(3rem,14vw,4.5rem)}.hero{padding:30px 0 0}.art{max-width:330px}.strip{align-items:start;flex-direction:column}section:not(.hero){padding:26px 0}.row{padding:18px}.highlights{gap:10px}.highlights a{padding:16px}#contact{gap:8px}#contact>div{padding:0}#contact iframe{height:930px}.cv h1{font-size:2.3rem}}
 }
 @media screen{#projects .grid{align-items:stretch}#projects article,#skills article{display:flex;flex-direction:column}article>p{flex:1}.cover{flex-shrink:0}#contact .fallback a{display:inline-block;font-weight:bold}#contact>div{overflow-wrap:anywhere}}
+/* Decorative greeting beside the original shield and wordmark */
+.logo::after{content:"";width:56px;height:68px;flex:none;background:url("hello-bot.svg") center/contain no-repeat,radial-gradient(ellipse,#dcefff,transparent 72%);pointer-events:none}
+@media(max-width:900px){.logo::after{width:48px;height:60px}}
+@media(min-width:901px) and (max-width:1200px){header .wrap.bar{width:96%}header .bar nav{gap:1vw;font-size:.85rem}header .bar .btn{padding:10px} .logo::after{width:48px}}
+@media(max-width:435px){header .wrap.bar{width:95%}header .bar .btn{padding:10px 7px;font-size:13px}header .bar #toggle{margin-left:2px;padding:8px}header .logo{gap:4px}header .logo .brand-name{font-size:15px}}
+@media(max-width:350px){header .logo::after{width:40px}header .logo .brand-name{font-size:13px}header .bar .btn{font-size:12px}}
+@media print{.logo::after{display:none}}
